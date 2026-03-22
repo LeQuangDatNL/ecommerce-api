@@ -1,0 +1,51 @@
+# Danh sách API Endpoints
+
+## User APIs
+- GET /api/users - Lấy tất cả người dùng
+- GET /api/users/{id} - Lấy người dùng theo ID
+- POST /api/users - Tạo người dùng mới
+- PUT /api/users/{id} - Cập nhật người dùng
+- DELETE /api/users/{id} - Xóa người dùng
+
+## Category APIs
+- GET /api/categories - Lấy tất cả danh mục
+- GET /api/categories/{id} - Lấy danh mục theo ID
+- POST /api/categories - Tạo danh mục mới
+- PUT /api/categories/{id} - Cập nhật danh mục
+- DELETE /api/categories/{id} - Xóa danh mục
+
+## Product APIs
+- GET /api/products - Lấy tất cả sản phẩm
+- GET /api/products/{id} - Lấy sản phẩm theo ID
+- GET /api/products/category/{categoryId} - Lấy sản phẩm theo danh mục
+- POST /api/products - Tạo sản phẩm mới
+- PUT /api/products/{id} - Cập nhật sản phẩm
+- DELETE /api/products/{id} - Xóa sản phẩm
+
+## Cart APIs
+- GET /api/cart/user/{userId} - Lấy giỏ hàng của người dùng
+- POST /api/cart/user/{userId} - Tạo giỏ hàng mới
+- POST /api/cart/user/{userId}/add - Thêm sản phẩm vào giỏ hàng
+- DELETE /api/cart/user/{userId}/remove/{productId} - Xóa sản phẩm khỏi giỏ hàng
+- DELETE /api/cart/user/{userId}/clear - Xóa toàn bộ giỏ hàng
+
+## Order APIs
+- GET /api/orders - Lấy tất cả đơn hàng
+- GET /api/orders/{id} - Lấy đơn hàng theo ID
+- GET /api/orders/user/{userId} - Lấy đơn hàng của người dùng
+- POST /api/orders/user/{userId} - Tạo đơn hàng từ giỏ hàng
+- PUT /api/orders/{id}/status - Cập nhật trạng thái đơn hàng
+- DELETE /api/orders/{id} - Xóa đơn hàng
+
+## Review APIs
+- GET /api/reviews - Lấy tất cả đánh giá
+- GET /api/reviews/{id} - Lấy đánh giá theo ID
+- GET /api/reviews/product/{productId} - Lấy đánh giá theo sản phẩm
+- GET /api/reviews/user/{userId} - Lấy đánh giá theo người dùng
+- POST /api/reviews - Tạo đánh giá mới
+- PUT /api/reviews/{id} - Cập nhật đánh giá
+- DELETE /api/reviews/{id} - Xóa đánh giá
+
+## Home APIs
+- GET / - Chuyển hướng đến Swagger UI
+- GET /error - Chuyển hướng đến Swagger UI
